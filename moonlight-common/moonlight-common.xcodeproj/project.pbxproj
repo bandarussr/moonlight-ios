@@ -42,14 +42,14 @@
 		98B8C2B7262BC1220027F659 /* PlatformCrypto.c in Sources */ = {isa = PBXBuildFile; fileRef = 98B8C2B5262BC1220027F659 /* PlatformCrypto.c */; };
 		98C1FC13218404040023FDDF /* SimpleStun.c in Sources */ = {isa = PBXBuildFile; fileRef = 98C1FC11218404030023FDDF /* SimpleStun.c */; };
 		98C1FC142184124C0023FDDF /* SimpleStun.c in Sources */ = {isa = PBXBuildFile; fileRef = 98C1FC11218404030023FDDF /* SimpleStun.c */; };
-		A10000112F00000100000001 /* Pairing.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000102F00000100000001 /* Pairing.c */; };
-		A10000122F00000100000001 /* Pairing.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000102F00000100000001 /* Pairing.c */; };
-		A10000142F00000100000001 /* VideoFormats.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000132F00000100000001 /* VideoFormats.c */; };
-		A10000152F00000100000001 /* VideoFormats.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000132F00000100000001 /* VideoFormats.c */; };
 		98F145352667D847004018E3 /* RtpAudioQueue.c in Sources */ = {isa = PBXBuildFile; fileRef = 98F145332667D847004018E3 /* RtpAudioQueue.c */; };
 		98F145362667D847004018E3 /* RtpAudioQueue.c in Sources */ = {isa = PBXBuildFile; fileRef = 98F145332667D847004018E3 /* RtpAudioQueue.c */; };
 		98F145372667D847004018E3 /* RtpVideoQueue.c in Sources */ = {isa = PBXBuildFile; fileRef = 98F145342667D847004018E3 /* RtpVideoQueue.c */; };
 		98F145382667D847004018E3 /* RtpVideoQueue.c in Sources */ = {isa = PBXBuildFile; fileRef = 98F145342667D847004018E3 /* RtpVideoQueue.c */; };
+		A10000112F00000100000001 /* Pairing.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000102F00000100000001 /* Pairing.c */; };
+		A10000122F00000100000001 /* Pairing.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000102F00000100000001 /* Pairing.c */; };
+		A10000142F00000100000001 /* VideoFormats.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000132F00000100000001 /* VideoFormats.c */; };
+		A10000152F00000100000001 /* VideoFormats.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000132F00000100000001 /* VideoFormats.c */; };
 		FB1A67FA21324F4900507771 /* AudioStream.c in Sources */ = {isa = PBXBuildFile; fileRef = 98AB2E1A1CAD423B0089BB98 /* AudioStream.c */; };
 		FB1A67FB21324F4900507771 /* ByteBuffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 98AB2E1B1CAD423B0089BB98 /* ByteBuffer.c */; };
 		FB1A67FC21324F4900507771 /* Connection.c in Sources */ = {isa = PBXBuildFile; fileRef = 98AB2E1D1CAD423B0089BB98 /* Connection.c */; };
@@ -381,7 +381,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 2700;
+				LastUpgradeCheck = 2730;
 				ORGANIZATIONNAME = "Moonlight Stream";
 				TargetAttributes = {
 					FB1A67EE21324EE300507771 = {
@@ -511,8 +511,8 @@
 					"moonlight-common-c/enet/include",
 					"moonlight-common-c/nanors",
 					"moonlight-common-c/nanors/deps/obl",
-					"../libs/libexpat/include",
-					"../libs/openssl/include",
+					../libs/libexpat/include,
+					../libs/openssl/include,
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				MTL_ENABLE_DEBUG_INFO = YES;
@@ -544,8 +544,8 @@
 					"moonlight-common-c/enet/include",
 					"moonlight-common-c/nanors",
 					"moonlight-common-c/nanors/deps/obl",
-					"../libs/libexpat/include",
-					"../libs/openssl/include",
+					../libs/libexpat/include,
+					../libs/openssl/include,
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -564,6 +564,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
@@ -629,6 +630,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
@@ -695,8 +697,8 @@
 					"moonlight-common-c/enet/include",
 					"moonlight-common-c/nanors",
 					"moonlight-common-c/nanors/deps/obl",
-					"../libs/libexpat/include",
-					"../libs/openssl/include",
+					../libs/libexpat/include,
+					../libs/openssl/include,
 				);
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
@@ -716,8 +718,8 @@
 					"moonlight-common-c/enet/include",
 					"moonlight-common-c/nanors",
 					"moonlight-common-c/nanors/deps/obl",
-					"../libs/libexpat/include",
-					"../libs/openssl/include",
+					../libs/libexpat/include,
+					../libs/openssl/include,
 				);
 				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";

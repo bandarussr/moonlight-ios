@@ -76,8 +76,9 @@ static const CGFloat MIN_EXIT_SWIPE_DISTANCE = 100;
     [self returnToMainFrame];
 }
 - (void)controllerPlayPauseButtonPressed:(id)sender {
-    Log(LOG_I, @"Play/Pause button pressed -- backing out of stream");
-    [self returnToMainFrame];
+    Log(LOG_I, @"Play/Pause button pressed -- sending media play/pause");
+    LiSendKeyboardEvent((short)(0x8000 | 0xB3), KEY_ACTION_DOWN, 0);
+    LiSendKeyboardEvent((short)(0x8000 | 0xB3), KEY_ACTION_UP, 0);
 }
 #endif
 
